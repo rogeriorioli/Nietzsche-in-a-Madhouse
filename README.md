@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+*This is a submission for the [DEV April Fools Challenge](https://dev.to/challenges/aprilfools-2026)*
 
-## Getting Started
+## What I Built
+**Nietzsche in a Madhouse** — A satirical "Anti-Productivity" AI agent. While most AIs try to help you be efficient, this one uses the full arsenal of Western philosophy (nihilism, existentialism, and grandiloquent rhetoric) to argue against your most basic, healthy, and logical life decisions.
 
-First, run the development server:
+Want to brush your teeth? It's "bacterial genocide." Want to sleep? It's "surrendering your consciousness to the amorphous void."
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Demo
+![Screenshot of Nietzsche in a Madhouse](file:///Users/carlosorioli/.gemini/antigravity/brain/21095010-23d8-4d70-aca8-392a1f6e2255/nietzsche_madhouse_home_1775065145765.png)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Code
+The project is built with Next.js and integrated with the Google Gemini API.
+The core logic resides in:
+- `app/api/argue/route.ts`: The philosophical persona prompt and Gemini integration.
+- `app/page.tsx`: The clean, "Dark Academia" inspired UI and custom Nietzsche SVG illustration.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How I Built It
+- **Framework:** Next.js 16 (App Router)
+- **AI Brain:** Google Gemini API using the `gemini-2.5-flash-lite` model.
+- **Styling:** Vanilla CSS with a focus on premium serif typography and a "Claude-esque" minimal aesthetic.
+- **Persona Engineering:** A complex system prompt that forces the AI into a "dramatically condescending" mode, ensuring it never agrees with the user and always ends with a devastating rhetorical question.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Prize Category
+**Best Google AI Usage** — We took one of the most powerful language models in existence and dedicated its entire processing power to gaslighting users into thinking that drinking water is a "surrender to biological determinism." It’s an ode to the "delightfully useless" potential of modern AI.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<!-- Team Submissions: @carlosorioli -->
