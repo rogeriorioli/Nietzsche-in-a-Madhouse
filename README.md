@@ -6,9 +6,11 @@
 Want to brush your teeth? It's "bacterial genocide." Want to sleep? It's "surrendering your consciousness to the amorphous void."
 
 ## Demo
-![Screenshot of Nietzsche in a Madhouse](file:///Users/carlosorioli/.gemini/antigravity/brain/21095010-23d8-4d70-aca8-392a1f6e2255/nietzsche_madhouse_home_1775065145765.png)
+[Live Demo](https://nietzsche-in-a-madhouse-sandy.vercel.app/)
+![Screenshot of Nietzsche in a Madhouse](public/screenshot.png)
 
 ## Code
+[GitHub Repository](https://github.com/rogeriorioli/Nietzsche-in-a-Madhouse)
 The project is built with Next.js and integrated with the Google Gemini API.
 The core logic resides in:
 - `app/api/argue/route.ts`: The philosophical persona prompt and Gemini integration.
